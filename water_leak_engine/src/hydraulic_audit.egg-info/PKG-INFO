@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: hydraulic-audit
+Version: 0.1.0
+Summary: Water Distribution Network Hydraulic Pressure & Leak Localization Engine
+Requires-Python: >=3.9
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: patsy
+Requires-Dist: statsmodels
+Requires-Dist: scikit-learn
+Requires-Dist: numba
+Requires-Dist: matplotlib
+Requires-Dist: seaborn

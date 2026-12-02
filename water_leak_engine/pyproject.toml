@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hydraulic-audit"
+version = "0.1.0"
+description = "Water Distribution Network Hydraulic Pressure & Leak Localization Engine"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "pandas",
+    "patsy",
+    "statsmodels",
+    "scikit-learn",
+    "numba",
+    "matplotlib",
+    "seaborn",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
